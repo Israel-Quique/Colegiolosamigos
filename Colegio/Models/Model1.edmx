@@ -1,0 +1,112 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+  <!-- EF Runtime content -->
+  <edmx:Runtime>
+    <!-- SSDL content -->
+    <edmx:StorageModels>
+      <Schema Namespace="U_E_Los_AmigosModel.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2012" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+        <EntityType Name="Usuarios">
+          <Key>
+            <PropertyRef Name="Id_usu" />
+          </Key>
+          <Property Name="Id_usu" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="Nom_usu" Type="varchar" MaxLength="40" Nullable="false" />
+          <Property Name="App_usu" Type="varchar" MaxLength="40" Nullable="false" />
+          <Property Name="Apm_usu" Type="varchar" MaxLength="40" Nullable="false" />
+          <Property Name="Ci_usu" Type="varchar" MaxLength="40" Nullable="false" />
+          <Property Name="depto_usu" Type="varchar" MaxLength="40" Nullable="false" />
+          <Property Name="Fecha_nacimiento" Type="date" Nullable="false" />
+          <Property Name="Fecha_ingreso" Type="date" Nullable="false" />
+          <Property Name="Genero_usu" Type="varchar" MaxLength="1" Nullable="false" />
+          <Property Name="Direccion_usu" Type="varchar" MaxLength="60" Nullable="false" />
+          <Property Name="Correo_usu" Type="varchar" MaxLength="40" Nullable="false" />
+          <Property Name="telefono" Type="int" Nullable="false" />
+          <Property Name="Login_usu" Type="varchar" MaxLength="40" Nullable="false" />
+          <Property Name="Password_usu" Type="varchar" MaxLength="40" Nullable="false" />
+          <Property Name="Tipo_usu" Type="varchar" MaxLength="40" Nullable="false" />
+          <Property Name="Estado_usu" Type="int" Nullable="false" />
+        </EntityType>
+        <EntityContainer Name="U_E_Los_AmigosModelStoreContainer">
+          <EntitySet Name="Usuarios" EntityType="Self.Usuarios" Schema="dbo" store:Type="Tables" />
+        </EntityContainer>
+      </Schema>
+    </edmx:StorageModels>
+    <!-- CSDL content -->
+    <edmx:ConceptualModels>
+      <Schema Namespace="U_E_Los_AmigosModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+        <EntityType Name="Usuarios">
+          <Key>
+            <PropertyRef Name="Id_usu" />
+          </Key>
+          <Property Name="Id_usu" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="Nom_usu" Type="String" MaxLength="40" FixedLength="false" Unicode="false" Nullable="false" />
+          <Property Name="App_usu" Type="String" MaxLength="40" FixedLength="false" Unicode="false" Nullable="false" />
+          <Property Name="Apm_usu" Type="String" MaxLength="40" FixedLength="false" Unicode="false" Nullable="false" />
+          <Property Name="Ci_usu" Type="String" MaxLength="40" FixedLength="false" Unicode="false" Nullable="false" />
+          <Property Name="depto_usu" Type="String" MaxLength="40" FixedLength="false" Unicode="false" Nullable="false" />
+          <Property Name="Fecha_nacimiento" Type="DateTime" Nullable="false" Precision="0" />
+          <Property Name="Fecha_ingreso" Type="DateTime" Nullable="false" Precision="0" />
+          <Property Name="Genero_usu" Type="String" MaxLength="1" FixedLength="false" Unicode="false" Nullable="false" />
+          <Property Name="Direccion_usu" Type="String" MaxLength="60" FixedLength="false" Unicode="false" Nullable="false" />
+          <Property Name="Correo_usu" Type="String" MaxLength="40" FixedLength="false" Unicode="false" Nullable="false" />
+          <Property Name="telefono" Type="Int32" Nullable="false" />
+          <Property Name="Login_usu" Type="String" MaxLength="40" FixedLength="false" Unicode="false" Nullable="false" />
+          <Property Name="Password_usu" Type="String" MaxLength="40" FixedLength="false" Unicode="false" Nullable="false" />
+          <Property Name="Tipo_usu" Type="String" MaxLength="40" FixedLength="false" Unicode="false" Nullable="false" />
+          <Property Name="Estado_usu" Type="Int32" Nullable="false" />
+        </EntityType>
+        <EntityContainer Name="U_E_Los_AmigosEntities" annotation:LazyLoadingEnabled="true">
+          <EntitySet Name="Usuarios" EntityType="Self.Usuarios" />
+        </EntityContainer>
+      </Schema>
+    </edmx:ConceptualModels>
+    <!-- C-S mapping content -->
+    <edmx:Mappings>
+      <Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+        <EntityContainerMapping StorageEntityContainer="U_E_Los_AmigosModelStoreContainer" CdmEntityContainer="U_E_Los_AmigosEntities">
+          <EntitySetMapping Name="Usuarios">
+            <EntityTypeMapping TypeName="U_E_Los_AmigosModel.Usuarios">
+              <MappingFragment StoreEntitySet="Usuarios">
+                <ScalarProperty Name="Id_usu" ColumnName="Id_usu" />
+                <ScalarProperty Name="Nom_usu" ColumnName="Nom_usu" />
+                <ScalarProperty Name="App_usu" ColumnName="App_usu" />
+                <ScalarProperty Name="Apm_usu" ColumnName="Apm_usu" />
+                <ScalarProperty Name="Ci_usu" ColumnName="Ci_usu" />
+                <ScalarProperty Name="depto_usu" ColumnName="depto_usu" />
+                <ScalarProperty Name="Fecha_nacimiento" ColumnName="Fecha_nacimiento" />
+                <ScalarProperty Name="Fecha_ingreso" ColumnName="Fecha_ingreso" />
+                <ScalarProperty Name="Genero_usu" ColumnName="Genero_usu" />
+                <ScalarProperty Name="Direccion_usu" ColumnName="Direccion_usu" />
+                <ScalarProperty Name="Correo_usu" ColumnName="Correo_usu" />
+                <ScalarProperty Name="telefono" ColumnName="telefono" />
+                <ScalarProperty Name="Login_usu" ColumnName="Login_usu" />
+                <ScalarProperty Name="Password_usu" ColumnName="Password_usu" />
+                <ScalarProperty Name="Tipo_usu" ColumnName="Tipo_usu" />
+                <ScalarProperty Name="Estado_usu" ColumnName="Estado_usu" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+        </EntityContainerMapping>
+      </Mapping>
+    </edmx:Mappings>
+  </edmx:Runtime>
+  <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <Connection>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="MetadataArtifactProcessing" Value="EmbedInOutputAssembly" />
+      </DesignerInfoPropertySet>
+    </Connection>
+    <Options>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="ValidateOnBuild" Value="true" />
+        <DesignerProperty Name="EnablePluralization" Value="false" />
+        <DesignerProperty Name="IncludeForeignKeysInModel" Value="true" />
+        <DesignerProperty Name="UseLegacyProvider" Value="false" />
+        <DesignerProperty Name="CodeGenerationStrategy" Value="Ninguno" />
+      </DesignerInfoPropertySet>
+    </Options>
+    <!-- Diagram content (shape and connector positions) -->
+    <Diagrams></Diagrams>
+  </Designer>
+</edmx:Edmx>

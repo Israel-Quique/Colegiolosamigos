@@ -1,0 +1,8 @@
+# Evitar carpetas de compilación y paquetes
+[Bb]in/
+[Oo]bj/
+packages/
+.vs/
+*.user
+*.suo
+*.bak

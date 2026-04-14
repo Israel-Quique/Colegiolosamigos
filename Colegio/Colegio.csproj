@@ -1,0 +1,509 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{357914D5-422B-4B54-99F6-703F453DA58B}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Colegio</RootNamespace>
+    <AssemblyName>Colegio</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Bunifu_UI_v1.52">
+      <HintPath>..\..\..\..\Desktop\Bunifu_UI_v1.52.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.2.0\lib\net45\EntityFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework.SqlServer, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.2.0\lib\net45\EntityFramework.SqlServer.dll</HintPath>
+    </Reference>
+    <Reference Include="Gma.QrCodeNet.Encoding, Version=0.4.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\QrCode.Net.0.4.0.0\lib\net45\Gma.QrCodeNet.Encoding.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.Common, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1404.0\lib\net40\Microsoft.ReportViewer.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.DataVisualization, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1404.0\lib\net40\Microsoft.ReportViewer.DataVisualization.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.Design, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1404.0\lib\net40\Microsoft.ReportViewer.Design.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.ProcessingObjectModel, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1404.0\lib\net40\Microsoft.ReportViewer.ProcessingObjectModel.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.WinForms, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1404.0\lib\net40\Microsoft.ReportViewer.WinForms.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.SqlServer.Types, Version=14.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.SqlServer.Types.14.0.314.76\lib\net40\Microsoft.SqlServer.Types.dll</HintPath>
+    </Reference>
+    <Reference Include="PresentationCore" />
+    <Reference Include="PresentationFramework" />
+    <Reference Include="QRCoder, Version=1.3.9.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\QRCoder.1.3.9\lib\net40\QRCoder.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Configuration.ConfigurationManager, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Configuration.ConfigurationManager.4.7.0\lib\net461\System.Configuration.ConfigurationManager.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.OracleClient" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Net" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.Security.AccessControl, Version=4.1.3.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Security.AccessControl.4.7.0\lib\net461\System.Security.AccessControl.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Security.Permissions, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Security.Permissions.4.7.0\lib\net461\System.Security.Permissions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Security.Principal.Windows, Version=4.1.3.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Security.Principal.Windows.4.7.0\lib\net461\System.Security.Principal.Windows.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ServiceProcess" />
+    <Reference Include="System.Speech" />
+    <Reference Include="System.Transactions" />
+    <Reference Include="System.Xaml" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="UIAutomationProvider" />
+    <Reference Include="WindowsBase" />
+    <Reference Include="WindowsFormsIntegration" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Agregar_est.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Agregar_est.Designer.cs">
+      <DependentUpon>Agregar_est.cs</DependentUpon>
+    </Compile>
+    <Compile Include="A_est.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="A_est.Designer.cs">
+      <DependentUpon>A_est.cs</DependentUpon>
+    </Compile>
+    <Compile Include="A_prof.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="A_prof.Designer.cs">
+      <DependentUpon>A_prof.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AñadirAdm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AñadirAdm.Designer.cs">
+      <DependentUpon>AñadirAdm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Añadir_prof.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Añadir_prof.Designer.cs">
+      <DependentUpon>Añadir_prof.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BDComun.cs" />
+    <Compile Include="CAPADATOS2\Class_notas.cs" />
+    <Compile Include="CAPADATOS2\ConexionBD2.cs" />
+    <Compile Include="ModificarAdm\ModificarAdm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ModificarAdm\ModificarAdm.Designer.cs">
+      <DependentUpon>ModificarAdm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CAPADATOS\Clase_est.cs" />
+    <Compile Include="CAPADATOS\ConexionBD.cs" />
+    <Compile Include="Clases\ClssDivision.cs" />
+    <Compile Include="Clases\ClssMultiplicacion1.cs" />
+    <Compile Include="Clases\ClssResta.cs" />
+    <Compile Include="Clases\ClssSuma.cs" />
+    <Compile Include="Cryptography.cs" />
+    <Compile Include="DsFinal.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DsFinal.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DsPrimer.cs">
+      <DependentUpon>DsPrimer.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DsPrimer.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DsPrimer.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DsSegundo.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DsSegundo.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DsTercero.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DsTercero.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Eliminados.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Eliminados.Designer.cs">
+      <DependentUpon>Eliminados.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Eliminar_est.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Eliminar_est.Designer.cs">
+      <DependentUpon>Eliminar_est.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Eliminar_prof.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Eliminar_prof.Designer.cs">
+      <DependentUpon>Eliminar_prof.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Estudiantes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Estudiantes.Designer.cs">
+      <DependentUpon>Estudiantes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Final.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Final.Designer.cs">
+      <DependentUpon>Final.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GBoletines.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GBoletines.Designer.cs">
+      <DependentUpon>GBoletines.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Installedvoice.cs" />
+    <Compile Include="Listas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Listas.Designer.cs">
+      <DependentUpon>Listas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Login.Designer.cs">
+      <DependentUpon>Login.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Menu_adm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Menu_adm.Designer.cs">
+      <DependentUpon>Menu_adm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Menu_pro.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Menu_pro.Designer.cs">
+      <DependentUpon>Menu_pro.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Models\Model1.Context.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Model1.Context.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\Model1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Model1.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\Model1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Model1.edmx</DependentUpon>
+    </Compile>
+    <Compile Include="Models\Usuarios.cs">
+      <DependentUpon>Model1.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Modificarnotas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modificarnotas.Designer.cs">
+      <DependentUpon>Modificarnotas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modificar_est.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modificar_est.Designer.cs">
+      <DependentUpon>Modificar_est.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modificar_prof.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modificar_prof.Designer.cs">
+      <DependentUpon>Modificar_prof.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Notas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Notas.Designer.cs">
+      <DependentUpon>Notas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="primer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="primer.Designer.cs">
+      <DependentUpon>primer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="RAdm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RAdm.Designer.cs">
+      <DependentUpon>RAdm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Rprofesores.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Rprofesores.Designer.cs">
+      <DependentUpon>Rprofesores.cs</DependentUpon>
+    </Compile>
+    <Compile Include="segundo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="segundo.Designer.cs">
+      <DependentUpon>segundo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SqlServerTypes\Loader.cs" />
+    <Compile Include="tercero.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="tercero.Designer.cs">
+      <DependentUpon>tercero.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserBE.cs" />
+    <EmbeddedResource Include="Agregar_est.resx">
+      <DependentUpon>Agregar_est.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="A_est.resx">
+      <DependentUpon>A_est.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="A_prof.resx">
+      <DependentUpon>A_prof.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AñadirAdm.resx">
+      <DependentUpon>AñadirAdm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Añadir_prof.resx">
+      <DependentUpon>Añadir_prof.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ModificarAdm\ModificarAdm.resx">
+      <DependentUpon>ModificarAdm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CARD.rdlc" />
+    <EmbeddedResource Include="Eliminados.resx">
+      <DependentUpon>Eliminados.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Eliminar_est.resx">
+      <DependentUpon>Eliminar_est.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Eliminar_prof.resx">
+      <DependentUpon>Eliminar_prof.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Estudiantes.resx">
+      <DependentUpon>Estudiantes.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Final.resx">
+      <DependentUpon>Final.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GBoletines.resx">
+      <DependentUpon>GBoletines.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Listas.resx">
+      <DependentUpon>Listas.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Login.resx">
+      <DependentUpon>Login.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Menu_adm.resx">
+      <DependentUpon>Menu_adm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Menu_pro.resx">
+      <DependentUpon>Menu_pro.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modificarnotas.resx">
+      <DependentUpon>Modificarnotas.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modificar_est.resx">
+      <DependentUpon>Modificar_est.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modificar_prof.resx">
+      <DependentUpon>Modificar_prof.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Notas.resx">
+      <DependentUpon>Notas.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="primer.resx">
+      <DependentUpon>primer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="RAdm.resx">
+      <DependentUpon>RAdm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rpprimer.rdlc" />
+    <EmbeddedResource Include="Rprofesores.resx">
+      <DependentUpon>Rprofesores.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rpsegundo.rdlc" />
+    <EmbeddedResource Include="Rptercero.rdlc" />
+    <EmbeddedResource Include="Rptfinalrdlc.rdlc" />
+    <EmbeddedResource Include="segundo.resx">
+      <DependentUpon>segundo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tercero.resx">
+      <DependentUpon>tercero.cs</DependentUpon>
+    </EmbeddedResource>
+    <EntityDeploy Include="Models\Model1.edmx">
+      <Generator>EntityModelCodeGenerator</Generator>
+      <LastGenOutput>Model1.Designer.cs</LastGenOutput>
+    </EntityDeploy>
+    <None Include="..\.editorconfig">
+      <Link>.editorconfig</Link>
+    </None>
+    <None Include="DsFinal.xsc">
+      <DependentUpon>DsFinal.xsd</DependentUpon>
+    </None>
+    <None Include="DsFinal.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DsFinal.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DsFinal.xss">
+      <DependentUpon>DsFinal.xsd</DependentUpon>
+    </None>
+    <None Include="DsPrimer.xsc">
+      <DependentUpon>DsPrimer.xsd</DependentUpon>
+    </None>
+    <None Include="DsPrimer.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DsPrimer.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DsPrimer.xss">
+      <DependentUpon>DsPrimer.xsd</DependentUpon>
+    </None>
+    <None Include="DsSegundo.xsc">
+      <DependentUpon>DsSegundo.xsd</DependentUpon>
+    </None>
+    <None Include="DsSegundo.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DsSegundo.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DsSegundo.xss">
+      <DependentUpon>DsSegundo.xsd</DependentUpon>
+    </None>
+    <None Include="DsTercero.xsc">
+      <DependentUpon>DsTercero.xsd</DependentUpon>
+    </None>
+    <None Include="DsTercero.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DsTercero.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DsTercero.xss">
+      <DependentUpon>DsTercero.xsd</DependentUpon>
+    </None>
+    <None Include="Models\Model1.edmx.diagram">
+      <DependentUpon>Model1.edmx</DependentUpon>
+    </None>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Models\Model1.Context.tt">
+      <Generator>TextTemplatingFileGenerator</Generator>
+      <LastGenOutput>Model1.Context.cs</LastGenOutput>
+      <DependentUpon>Model1.edmx</DependentUpon>
+    </Content>
+    <Content Include="Models\Model1.tt">
+      <Generator>TextTemplatingFileGenerator</Generator>
+      <DependentUpon>Model1.edmx</DependentUpon>
+      <LastGenOutput>Model1.cs</LastGenOutput>
+    </Content>
+    <None Include="Resources\j1.png" />
+    <None Include="Resources\empleados.png" />
+    <Content Include="SqlServerTypes\readme.htm" />
+    <Content Include="SqlServerTypes\x64\msvcr120.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="SqlServerTypes\x64\SqlServerSpatial140.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="SqlServerTypes\x86\msvcr120.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="SqlServerTypes\x86\SqlServerSpatial140.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <None Include="Resources\1587504868601.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{508349B6-6B84-4DF5-91F0-309BEEBAD82D}" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Connected Services\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
